@@ -12,6 +12,7 @@ How to Run
 Clone the Repository
 
 git clone https://github.com/ezFaith/Password-Hashing-Cracking
+
 cd Password-Hashing-Cracking
 
 Generate a Hashed Password
@@ -38,4 +39,5 @@ Salting: As a next step, I will explore the concept of "salting" to make diction
 Connect with Me
 
 LinkedIn: https://www.linkedin.com/in/dipankarsaha2001/
+
 GitHub: https://github.com/ezFaith
